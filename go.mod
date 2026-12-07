@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/argus instead.
 module github.com/xmidt-org/argus
 
 go 1.27.3
